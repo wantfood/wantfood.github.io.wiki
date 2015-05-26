@@ -1,6 +1,6 @@
 # **Frequently Asked Questions**
 
-## What do we do?
+## **How does this work?**
 ### Make an offer on a product you want by telling us how much you would be willing to pay, how many you want and when you would like to receive them by. The wantfood.co system pools all offers and determines how to make the most people happy – the most product, for the lowest price, to the most people.
 
 ## Payment
